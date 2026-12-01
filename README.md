@@ -15,7 +15,7 @@ Ejercicios que muestran el manejo de los conceptos fundamentales de cada lenguaj
 | `programas-basicos/android-kotlin` | Kotlin | Contador, lista de parques con fragments, ejemplos de interfaz |
 | `programas-basicos/flutter` | Dart | Aplicación de dos pantallas |
 
-## Proyectos personales
+## Proyectos 
 
 | Proyecto | Lenguaje | Descripción |
 |---|---|---|
