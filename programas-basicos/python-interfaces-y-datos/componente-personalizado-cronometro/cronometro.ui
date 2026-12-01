@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Cronometro</class>
+ <widget class="QWidget" name="Cronometro">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>218</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>cronometro</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/*fondo*/
+QWidget#Cronometro{
+	background-color: 	#fff0f5;
+}
+/*texto del aviso*/
+QCheckBox{
+	color:#8a3b5c
+}
+
+QTimeEdit{
+	background-color: white;
+    color: #8a3b5c;
+    border: 1px solid #f48fb1;
+    border-radius: 6px;
+    padding: 3px 6px;
+}
+
+/*pantalla del tiempo*/
+QLabel#label_tiempo{
+	 background-color: white;
+    color: #c2185b;
+    border: 2px solid #e75480;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+/*Botones*/
+QPushButton{
+	background-color: #f8bbd0;
+    border: 1px solid #f48fb1;
+    border-radius: 10px;
+    padding: 6px;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <item>
+      <widget class="QCheckBox" name="chk_avisar">
+       <property name="text">
+        <string>avisar cuendo llegue a ...</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QTimeEdit" name="time_aviso">
+       <property name="displayFormat">
+        <string>H:mm:ss</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_tiempo">
+     <property name="font">
+      <font>
+       <pointsize>20</pointsize>
+      </font>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::Shape::Box</enum>
+     </property>
+     <property name="text">
+      <string>00:00:00</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="btn_play">
+     <property name="text">
+      <string/>
+     </property>
+     <property name="icon">
+      <iconset resource="imagen.qrc">
+       <normaloff>:/imagenes/pausa.png</normaloff>:/imagenes/pausa.png</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>48</width>
+       <height>48</height>
+      </size>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="btn_pausa">
+     <property name="text">
+      <string/>
+     </property>
+     <property name="icon">
+      <iconset resource="imagen.qrc">
+       <normaloff>:/imagenes/pausa.jpg</normaloff>:/imagenes/pausa.jpg</iconset>
+     </property>
+     <property name="iconSize">
+      <size>
+       <width>48</width>
+       <height>48</height>
+      </size>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="imagen.qrc"/>
+ </resources>
+ <connections/>
+</ui>

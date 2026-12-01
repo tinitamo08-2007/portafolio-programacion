@@ -1,0 +1,501 @@
+Sun Nov 29 20:18:31 CET 2026;Productor;GENERADO;1;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:31 CET 2026;Clasificador-1;CLASIFICADO;1;PEQUENO;validacion
+Sun Nov 29 20:18:31 CET 2026;Procesador-1;INICIO_PROCESO;1;PEQUENO;validacion
+Sun Nov 29 20:18:32 CET 2026;Productor;GENERADO;2;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:32 CET 2026;Clasificador-2;CLASIFICADO;2;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:32 CET 2026;Procesador-2;INICIO_PROCESO;2;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:32 CET 2026;Procesador-1;FIN_PROCESO;1;PEQUENO;validacion
+Sun Nov 29 20:18:32 CET 2026;Productor;GENERADO;3;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:32 CET 2026;Salida;ENVIADO;1;PEQUENO;754
+Sun Nov 29 20:18:32 CET 2026;Clasificador-1;CLASIFICADO;3;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:32 CET 2026;Procesador-1;INICIO_PROCESO;3;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:32 CET 2026;Productor;GENERADO;4;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:32 CET 2026;Clasificador-2;CLASIFICADO;4;GRANDE;compresion
+Sun Nov 29 20:18:32 CET 2026;Procesador-2;FIN_PROCESO;2;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:32 CET 2026;Procesador-2;INICIO_PROCESO;4;GRANDE;compresion
+Sun Nov 29 20:18:32 CET 2026;Productor;GENERADO;5;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:33 CET 2026;Salida;ENVIADO;2;MEDIANO;1052
+Sun Nov 29 20:18:33 CET 2026;Clasificador-1;CLASIFICADO;5;PEQUENO;validacion
+Sun Nov 29 20:18:33 CET 2026;Productor;GENERADO;6;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:33 CET 2026;Procesador-1;FIN_PROCESO;3;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:33 CET 2026;Procesador-1;INICIO_PROCESO;5;PEQUENO;validacion
+Sun Nov 29 20:18:33 CET 2026;Salida;ENVIADO;3;MEDIANO;1057
+Sun Nov 29 20:18:33 CET 2026;Clasificador-2;CLASIFICADO;6;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:33 CET 2026;Productor;GENERADO;7;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:33 CET 2026;Procesador-1;FIN_PROCESO;5;PEQUENO;validacion
+Sun Nov 29 20:18:33 CET 2026;Procesador-1;INICIO_PROCESO;6;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:33 CET 2026;Clasificador-1;CLASIFICADO;7;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:33 CET 2026;Salida;ENVIADO;5;PEQUENO;857
+Sun Nov 29 20:18:33 CET 2026;Productor;GENERADO;8;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:34 CET 2026;Clasificador-2;CLASIFICADO;8;PEQUENO;validacion
+Sun Nov 29 20:18:34 CET 2026;Productor;GENERADO;9;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:34 CET 2026;Procesador-2;FIN_PROCESO;4;GRANDE;compresion
+Sun Nov 29 20:18:34 CET 2026;Procesador-2;INICIO_PROCESO;7;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:34 CET 2026;Clasificador-1;CLASIFICADO;9;FRAGIL;embalaje
+Sun Nov 29 20:18:34 CET 2026;Procesador-1;FIN_PROCESO;6;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:34 CET 2026;Procesador-1;INICIO_PROCESO;8;PEQUENO;validacion
+Sun Nov 29 20:18:34 CET 2026;Salida;ENVIADO;4;GRANDE;1751
+Sun Nov 29 20:18:34 CET 2026;Productor;GENERADO;10;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:34 CET 2026;Salida;ENVIADO;6;MEDIANO;1301
+Sun Nov 29 20:18:34 CET 2026;Clasificador-2;CLASIFICADO;10;PEQUENO;validacion
+Sun Nov 29 20:18:34 CET 2026;Productor;GENERADO;11;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:34 CET 2026;Procesador-1;FIN_PROCESO;8;PEQUENO;validacion
+Sun Nov 29 20:18:34 CET 2026;Procesador-1;INICIO_PROCESO;9;FRAGIL;embalaje
+Sun Nov 29 20:18:34 CET 2026;Salida;ENVIADO;8;PEQUENO;1056
+Sun Nov 29 20:18:34 CET 2026;Procesador-2;FIN_PROCESO;7;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:34 CET 2026;Procesador-2;INICIO_PROCESO;10;PEQUENO;validacion
+Sun Nov 29 20:18:34 CET 2026;Clasificador-1;CLASIFICADO;11;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:35 CET 2026;Productor;GENERADO;12;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:35 CET 2026;Salida;ENVIADO;7;MEDIANO;1550
+Sun Nov 29 20:18:35 CET 2026;Clasificador-2;CLASIFICADO;12;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:35 CET 2026;Procesador-2;FIN_PROCESO;10;PEQUENO;validacion
+Sun Nov 29 20:18:35 CET 2026;Procesador-2;INICIO_PROCESO;11;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:35 CET 2026;Productor;GENERADO;13;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:35 CET 2026;Salida;ENVIADO;10;PEQUENO;1048
+Sun Nov 29 20:18:35 CET 2026;Clasificador-1;CLASIFICADO;13;URGENTE;ruta_urgente
+Sun Nov 29 20:18:35 CET 2026;Productor;GENERADO;14;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:35 CET 2026;Procesador-1;FIN_PROCESO;9;FRAGIL;embalaje
+Sun Nov 29 20:18:35 CET 2026;Procesador-1;INICIO_PROCESO;12;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:35 CET 2026;Clasificador-2;CLASIFICADO;14;URGENTE;ruta_urgente
+Sun Nov 29 20:18:35 CET 2026;Salida;ENVIADO;9;FRAGIL;1756
+Sun Nov 29 20:18:35 CET 2026;Productor;GENERADO;15;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:36 CET 2026;Procesador-2;FIN_PROCESO;11;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:36 CET 2026;Procesador-2;INICIO_PROCESO;13;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Clasificador-1;CLASIFICADO;15;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Salida;ENVIADO;11;MEDIANO;1449
+Sun Nov 29 20:18:36 CET 2026;Productor;GENERADO;16;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:36 CET 2026;Procesador-2;FIN_PROCESO;13;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Procesador-2;INICIO_PROCESO;14;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Salida;ENVIADO;13;URGENTE;1097
+Sun Nov 29 20:18:36 CET 2026;Procesador-1;FIN_PROCESO;12;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:36 CET 2026;Procesador-1;INICIO_PROCESO;15;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Clasificador-2;CLASIFICADO;16;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Procesador-2;FIN_PROCESO;14;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Procesador-2;INICIO_PROCESO;16;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Productor;GENERADO;17;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:36 CET 2026;Salida;ENVIADO;12;MEDIANO;1554
+Sun Nov 29 20:18:36 CET 2026;Procesador-1;FIN_PROCESO;15;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Salida;ENVIADO;14;URGENTE;1104
+Sun Nov 29 20:18:36 CET 2026;Clasificador-1;CLASIFICADO;17;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:36 CET 2026;Procesador-1;INICIO_PROCESO;17;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:36 CET 2026;Procesador-2;FIN_PROCESO;16;URGENTE;ruta_urgente
+Sun Nov 29 20:18:36 CET 2026;Productor;GENERADO;18;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:36 CET 2026;Salida;ENVIADO;15;URGENTE;954
+Sun Nov 29 20:18:37 CET 2026;Clasificador-2;CLASIFICADO;18;FRAGIL;embalaje
+Sun Nov 29 20:18:37 CET 2026;Procesador-2;INICIO_PROCESO;18;FRAGIL;embalaje
+Sun Nov 29 20:18:37 CET 2026;Salida;ENVIADO;16;URGENTE;804
+Sun Nov 29 20:18:37 CET 2026;Productor;GENERADO;19;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:37 CET 2026;Clasificador-1;CLASIFICADO;19;PEQUENO;validacion
+Sun Nov 29 20:18:37 CET 2026;Procesador-1;FIN_PROCESO;17;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:37 CET 2026;Procesador-1;INICIO_PROCESO;19;PEQUENO;validacion
+Sun Nov 29 20:18:37 CET 2026;Productor;GENERADO;20;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:37 CET 2026;Salida;ENVIADO;17;MEDIANO;1052
+Sun Nov 29 20:18:37 CET 2026;Clasificador-2;CLASIFICADO;20;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:37 CET 2026;Productor;GENERADO;21;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:37 CET 2026;Procesador-1;FIN_PROCESO;19;PEQUENO;validacion
+Sun Nov 29 20:18:37 CET 2026;Procesador-1;INICIO_PROCESO;20;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:37 CET 2026;Clasificador-1;CLASIFICADO;21;URGENTE;ruta_urgente
+Sun Nov 29 20:18:38 CET 2026;Salida;ENVIADO;19;PEQUENO;853
+Sun Nov 29 20:18:38 CET 2026;Procesador-2;FIN_PROCESO;18;FRAGIL;embalaje
+Sun Nov 29 20:18:38 CET 2026;Procesador-2;INICIO_PROCESO;21;URGENTE;ruta_urgente
+Sun Nov 29 20:18:38 CET 2026;Productor;GENERADO;22;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:38 CET 2026;Salida;ENVIADO;18;FRAGIL;1353
+Sun Nov 29 20:18:38 CET 2026;Clasificador-2;CLASIFICADO;22;PEQUENO;validacion
+Sun Nov 29 20:18:38 CET 2026;Procesador-2;FIN_PROCESO;21;URGENTE;ruta_urgente
+Sun Nov 29 20:18:38 CET 2026;Procesador-2;INICIO_PROCESO;22;PEQUENO;validacion
+Sun Nov 29 20:18:38 CET 2026;Productor;GENERADO;23;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:38 CET 2026;Salida;ENVIADO;21;URGENTE;700
+Sun Nov 29 20:18:38 CET 2026;Procesador-1;FIN_PROCESO;20;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:38 CET 2026;Clasificador-1;CLASIFICADO;23;FRAGIL;embalaje
+Sun Nov 29 20:18:38 CET 2026;Procesador-1;INICIO_PROCESO;23;FRAGIL;embalaje
+Sun Nov 29 20:18:38 CET 2026;Productor;GENERADO;24;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:38 CET 2026;Procesador-2;FIN_PROCESO;22;PEQUENO;validacion
+Sun Nov 29 20:18:38 CET 2026;Salida;ENVIADO;20;MEDIANO;1254
+Sun Nov 29 20:18:38 CET 2026;Salida;ENVIADO;22;PEQUENO;801
+Sun Nov 29 20:18:38 CET 2026;Clasificador-2;CLASIFICADO;24;GRANDE;compresion
+Sun Nov 29 20:18:38 CET 2026;Procesador-2;INICIO_PROCESO;24;GRANDE;compresion
+Sun Nov 29 20:18:38 CET 2026;Productor;GENERADO;25;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:39 CET 2026;Clasificador-1;CLASIFICADO;25;FRAGIL;embalaje
+Sun Nov 29 20:18:39 CET 2026;Productor;GENERADO;26;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:39 CET 2026;Clasificador-2;CLASIFICADO;26;FRAGIL;embalaje
+Sun Nov 29 20:18:39 CET 2026;Procesador-1;FIN_PROCESO;23;FRAGIL;embalaje
+Sun Nov 29 20:18:39 CET 2026;Procesador-1;INICIO_PROCESO;25;FRAGIL;embalaje
+Sun Nov 29 20:18:39 CET 2026;Productor;GENERADO;27;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:39 CET 2026;Salida;ENVIADO;23;FRAGIL;1353
+Sun Nov 29 20:18:39 CET 2026;Clasificador-1;CLASIFICADO;27;PEQUENO;validacion
+Sun Nov 29 20:18:39 CET 2026;Productor;GENERADO;28;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:40 CET 2026;Clasificador-2;CLASIFICADO;28;GRANDE;compresion
+Sun Nov 29 20:18:40 CET 2026;Procesador-2;FIN_PROCESO;24;GRANDE;compresion
+Sun Nov 29 20:18:40 CET 2026;Procesador-2;INICIO_PROCESO;26;FRAGIL;embalaje
+Sun Nov 29 20:18:40 CET 2026;Productor;GENERADO;29;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:40 CET 2026;Salida;ENVIADO;24;GRANDE;1654
+Sun Nov 29 20:18:40 CET 2026;Clasificador-1;CLASIFICADO;29;URGENTE;ruta_urgente
+Sun Nov 29 20:18:40 CET 2026;Productor;GENERADO;30;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:40 CET 2026;Procesador-1;FIN_PROCESO;25;FRAGIL;embalaje
+Sun Nov 29 20:18:40 CET 2026;Procesador-1;INICIO_PROCESO;27;PEQUENO;validacion
+Sun Nov 29 20:18:40 CET 2026;Clasificador-2;CLASIFICADO;30;PEQUENO;validacion
+Sun Nov 29 20:18:40 CET 2026;Salida;ENVIADO;25;FRAGIL;1754
+Sun Nov 29 20:18:40 CET 2026;Productor;GENERADO;31;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:40 CET 2026;Procesador-1;FIN_PROCESO;27;PEQUENO;validacion
+Sun Nov 29 20:18:40 CET 2026;Procesador-1;INICIO_PROCESO;28;GRANDE;compresion
+Sun Nov 29 20:18:40 CET 2026;Clasificador-1;CLASIFICADO;31;FRAGIL;embalaje
+Sun Nov 29 20:18:41 CET 2026;Productor;GENERADO;32;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:41 CET 2026;Salida;ENVIADO;27;PEQUENO;1550
+Sun Nov 29 20:18:41 CET 2026;Procesador-2;FIN_PROCESO;26;FRAGIL;embalaje
+Sun Nov 29 20:18:41 CET 2026;Procesador-2;INICIO_PROCESO;29;URGENTE;ruta_urgente
+Sun Nov 29 20:18:41 CET 2026;Clasificador-2;CLASIFICADO;32;FRAGIL;embalaje
+Sun Nov 29 20:18:41 CET 2026;Salida;ENVIADO;26;FRAGIL;2053
+Sun Nov 29 20:18:41 CET 2026;Productor;GENERADO;33;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:41 CET 2026;Procesador-2;FIN_PROCESO;29;URGENTE;ruta_urgente
+Sun Nov 29 20:18:41 CET 2026;Procesador-2;INICIO_PROCESO;30;PEQUENO;validacion
+Sun Nov 29 20:18:41 CET 2026;Salida;ENVIADO;29;URGENTE;1400
+Sun Nov 29 20:18:41 CET 2026;Clasificador-1;CLASIFICADO;33;FRAGIL;embalaje
+Sun Nov 29 20:18:41 CET 2026;Productor;GENERADO;34;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:41 CET 2026;Procesador-2;FIN_PROCESO;30;PEQUENO;validacion
+Sun Nov 29 20:18:41 CET 2026;Procesador-2;INICIO_PROCESO;31;FRAGIL;embalaje
+Sun Nov 29 20:18:41 CET 2026;Clasificador-2;CLASIFICADO;34;PEQUENO;validacion
+Sun Nov 29 20:18:41 CET 2026;Salida;ENVIADO;30;PEQUENO;1499
+Sun Nov 29 20:18:42 CET 2026;Productor;GENERADO;35;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:42 CET 2026;Clasificador-1;CLASIFICADO;35;FRAGIL;embalaje
+Sun Nov 29 20:18:42 CET 2026;Procesador-1;FIN_PROCESO;28;GRANDE;compresion
+Sun Nov 29 20:18:42 CET 2026;Procesador-1;INICIO_PROCESO;32;FRAGIL;embalaje
+Sun Nov 29 20:18:42 CET 2026;Productor;GENERADO;36;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:42 CET 2026;Salida;ENVIADO;28;GRANDE;2553
+Sun Nov 29 20:18:42 CET 2026;Clasificador-2;CLASIFICADO;36;GRANDE;compresion
+Sun Nov 29 20:18:42 CET 2026;Productor;GENERADO;37;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:42 CET 2026;Clasificador-1;CLASIFICADO;37;GRANDE;compresion
+Sun Nov 29 20:18:42 CET 2026;Procesador-2;FIN_PROCESO;31;FRAGIL;embalaje
+Sun Nov 29 20:18:42 CET 2026;Procesador-2;INICIO_PROCESO;33;FRAGIL;embalaje
+Sun Nov 29 20:18:42 CET 2026;Productor;GENERADO;38;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:42 CET 2026;Salida;ENVIADO;31;FRAGIL;2200
+Sun Nov 29 20:18:43 CET 2026;Clasificador-2;CLASIFICADO;38;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:43 CET 2026;Productor;GENERADO;39;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:43 CET 2026;Procesador-1;FIN_PROCESO;32;FRAGIL;embalaje
+Sun Nov 29 20:18:43 CET 2026;Procesador-1;INICIO_PROCESO;34;PEQUENO;validacion
+Sun Nov 29 20:18:43 CET 2026;Clasificador-1;CLASIFICADO;39;FRAGIL;embalaje
+Sun Nov 29 20:18:43 CET 2026;Salida;ENVIADO;32;FRAGIL;2348
+Sun Nov 29 20:18:43 CET 2026;Productor;GENERADO;40;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:43 CET 2026;Procesador-1;FIN_PROCESO;34;PEQUENO;validacion
+Sun Nov 29 20:18:43 CET 2026;Procesador-1;INICIO_PROCESO;35;FRAGIL;embalaje
+Sun Nov 29 20:18:43 CET 2026;Clasificador-2;CLASIFICADO;40;GRANDE;compresion
+Sun Nov 29 20:18:43 CET 2026;Productor;GENERADO;41;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:43 CET 2026;Procesador-2;FIN_PROCESO;33;FRAGIL;embalaje
+Sun Nov 29 20:18:43 CET 2026;Procesador-2;INICIO_PROCESO;36;GRANDE;compresion
+Sun Nov 29 20:18:43 CET 2026;Salida;ENVIADO;34;PEQUENO;2147
+Sun Nov 29 20:18:44 CET 2026;Salida;ENVIADO;33;FRAGIL;2601
+Sun Nov 29 20:18:44 CET 2026;Clasificador-1;CLASIFICADO;41;URGENTE;ruta_urgente
+Sun Nov 29 20:18:44 CET 2026;Productor;GENERADO;42;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:44 CET 2026;Clasificador-2;CLASIFICADO;42;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:44 CET 2026;Productor;GENERADO;43;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:44 CET 2026;Clasificador-1;CLASIFICADO;43;GRANDE;compresion
+Sun Nov 29 20:18:44 CET 2026;Procesador-1;FIN_PROCESO;35;FRAGIL;embalaje
+Sun Nov 29 20:18:44 CET 2026;Procesador-1;INICIO_PROCESO;37;GRANDE;compresion
+Sun Nov 29 20:18:44 CET 2026;Productor;GENERADO;44;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:44 CET 2026;Salida;ENVIADO;35;FRAGIL;2849
+Sun Nov 29 20:18:44 CET 2026;Clasificador-2;CLASIFICADO;44;URGENTE;ruta_urgente
+Sun Nov 29 20:18:45 CET 2026;Productor;GENERADO;45;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:45 CET 2026;Procesador-2;FIN_PROCESO;36;GRANDE;compresion
+Sun Nov 29 20:18:45 CET 2026;Procesador-2;INICIO_PROCESO;38;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:45 CET 2026;Clasificador-1;CLASIFICADO;45;PEQUENO;validacion
+Sun Nov 29 20:18:45 CET 2026;Salida;ENVIADO;36;GRANDE;2999
+Sun Nov 29 20:18:45 CET 2026;Productor;GENERADO;46;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:45 CET 2026;Clasificador-2;CLASIFICADO;46;PEQUENO;validacion
+Sun Nov 29 20:18:45 CET 2026;Productor;GENERADO;47;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:45 CET 2026;Clasificador-1;CLASIFICADO;47;PEQUENO;validacion
+Sun Nov 29 20:18:45 CET 2026;Procesador-2;FIN_PROCESO;38;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:45 CET 2026;Procesador-2;INICIO_PROCESO;39;FRAGIL;embalaje
+Sun Nov 29 20:18:45 CET 2026;Productor;GENERADO;48;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:45 CET 2026;Procesador-1;FIN_PROCESO;37;GRANDE;compresion
+Sun Nov 29 20:18:45 CET 2026;Procesador-1;INICIO_PROCESO;40;GRANDE;compresion
+Sun Nov 29 20:18:46 CET 2026;Salida;ENVIADO;38;MEDIANO;3098
+Sun Nov 29 20:18:46 CET 2026;Clasificador-2;CLASIFICADO;48;PEQUENO;validacion
+Sun Nov 29 20:18:46 CET 2026;Salida;ENVIADO;37;GRANDE;3550
+Sun Nov 29 20:18:46 CET 2026;Productor;GENERADO;49;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:46 CET 2026;Clasificador-1;CLASIFICADO;49;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:46 CET 2026;Productor;GENERADO;50;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:46 CET 2026;Clasificador-2;CLASIFICADO;50;GRANDE;compresion
+Sun Nov 29 20:18:46 CET 2026;Productor;GENERADO;51;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:46 CET 2026;Procesador-2;FIN_PROCESO;39;FRAGIL;embalaje
+Sun Nov 29 20:18:46 CET 2026;Procesador-2;INICIO_PROCESO;41;URGENTE;ruta_urgente
+Sun Nov 29 20:18:47 CET 2026;Salida;ENVIADO;39;FRAGIL;3800
+Sun Nov 29 20:18:47 CET 2026;Clasificador-1;CLASIFICADO;51;FRAGIL;embalaje
+Sun Nov 29 20:18:47 CET 2026;Procesador-2;FIN_PROCESO;41;URGENTE;ruta_urgente
+Sun Nov 29 20:18:47 CET 2026;Procesador-2;INICIO_PROCESO;42;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:47 CET 2026;Productor;GENERADO;52;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:47 CET 2026;Salida;ENVIADO;41;URGENTE;3448
+Sun Nov 29 20:18:47 CET 2026;Procesador-1;FIN_PROCESO;40;GRANDE;compresion
+Sun Nov 29 20:18:47 CET 2026;Procesador-1;INICIO_PROCESO;43;GRANDE;compresion
+Sun Nov 29 20:18:47 CET 2026;Clasificador-2;CLASIFICADO;52;FRAGIL;embalaje
+Sun Nov 29 20:18:47 CET 2026;Productor;GENERADO;53;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:47 CET 2026;Salida;ENVIADO;40;GRANDE;3945
+Sun Nov 29 20:18:47 CET 2026;Clasificador-1;CLASIFICADO;53;URGENTE;ruta_urgente
+Sun Nov 29 20:18:47 CET 2026;Productor;GENERADO;54;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:47 CET 2026;Procesador-2;FIN_PROCESO;42;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:47 CET 2026;Procesador-2;INICIO_PROCESO;44;URGENTE;ruta_urgente
+Sun Nov 29 20:18:47 CET 2026;Salida;ENVIADO;42;MEDIANO;3847
+Sun Nov 29 20:18:48 CET 2026;Clasificador-2;CLASIFICADO;54;PEQUENO;validacion
+Sun Nov 29 20:18:48 CET 2026;Productor;GENERADO;55;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:48 CET 2026;Procesador-2;FIN_PROCESO;44;URGENTE;ruta_urgente
+Sun Nov 29 20:18:48 CET 2026;Procesador-2;INICIO_PROCESO;45;PEQUENO;validacion
+Sun Nov 29 20:18:48 CET 2026;Salida;ENVIADO;44;URGENTE;3497
+Sun Nov 29 20:18:48 CET 2026;Clasificador-1;CLASIFICADO;55;GRANDE;compresion
+Sun Nov 29 20:18:48 CET 2026;Productor;GENERADO;56;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:48 CET 2026;Procesador-2;FIN_PROCESO;45;PEQUENO;validacion
+Sun Nov 29 20:18:48 CET 2026;Procesador-2;INICIO_PROCESO;46;PEQUENO;validacion
+Sun Nov 29 20:18:48 CET 2026;Procesador-1;FIN_PROCESO;43;GRANDE;compresion
+Sun Nov 29 20:18:48 CET 2026;Procesador-1;INICIO_PROCESO;47;PEQUENO;validacion
+Sun Nov 29 20:18:48 CET 2026;Salida;ENVIADO;45;PEQUENO;3596
+Sun Nov 29 20:18:48 CET 2026;Productor;GENERADO;57;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:48 CET 2026;Clasificador-2;CLASIFICADO;56;GRANDE;compresion
+Sun Nov 29 20:18:48 CET 2026;Salida;ENVIADO;43;GRANDE;4348
+Sun Nov 29 20:18:48 CET 2026;Clasificador-1;CLASIFICADO;57;PEQUENO;validacion
+Sun Nov 29 20:18:48 CET 2026;Procesador-2;FIN_PROCESO;46;PEQUENO;validacion
+Sun Nov 29 20:18:48 CET 2026;Procesador-2;INICIO_PROCESO;48;PEQUENO;validacion
+Sun Nov 29 20:18:48 CET 2026;Productor;GENERADO;58;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:49 CET 2026;Procesador-1;FIN_PROCESO;47;PEQUENO;validacion
+Sun Nov 29 20:18:49 CET 2026;Procesador-1;INICIO_PROCESO;49;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:49 CET 2026;Salida;ENVIADO;46;PEQUENO;3699
+Sun Nov 29 20:18:49 CET 2026;Clasificador-2;CLASIFICADO;58;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:49 CET 2026;Salida;ENVIADO;47;PEQUENO;3549
+Sun Nov 29 20:18:49 CET 2026;Productor;GENERADO;59;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:49 CET 2026;Procesador-2;FIN_PROCESO;48;PEQUENO;validacion
+Sun Nov 29 20:18:49 CET 2026;Procesador-2;INICIO_PROCESO;50;GRANDE;compresion
+Sun Nov 29 20:18:49 CET 2026;Salida;ENVIADO;48;PEQUENO;3498
+Sun Nov 29 20:18:49 CET 2026;Clasificador-1;CLASIFICADO;59;PEQUENO;validacion
+Sun Nov 29 20:18:49 CET 2026;Productor;GENERADO;60;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:49 CET 2026;Procesador-1;FIN_PROCESO;49;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:49 CET 2026;Procesador-1;INICIO_PROCESO;51;FRAGIL;embalaje
+Sun Nov 29 20:18:49 CET 2026;Clasificador-2;CLASIFICADO;60;PEQUENO;validacion
+Sun Nov 29 20:18:49 CET 2026;Productor;GENERADO;61;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:49 CET 2026;Salida;ENVIADO;49;MEDIANO;3640
+Sun Nov 29 20:18:50 CET 2026;Clasificador-1;CLASIFICADO;61;FRAGIL;embalaje
+Sun Nov 29 20:18:50 CET 2026;Productor;GENERADO;62;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:50 CET 2026;Productor;GENERADO;63;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:50 CET 2026;Procesador-2;FIN_PROCESO;50;GRANDE;compresion
+Sun Nov 29 20:18:50 CET 2026;Procesador-2;INICIO_PROCESO;52;FRAGIL;embalaje
+Sun Nov 29 20:18:50 CET 2026;Procesador-1;FIN_PROCESO;51;FRAGIL;embalaje
+Sun Nov 29 20:18:50 CET 2026;Procesador-1;INICIO_PROCESO;53;URGENTE;ruta_urgente
+Sun Nov 29 20:18:50 CET 2026;Salida;ENVIADO;50;GRANDE;4197
+Sun Nov 29 20:18:50 CET 2026;Productor;GENERADO;64;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:50 CET 2026;Clasificador-2;CLASIFICADO;62;URGENTE;ruta_urgente
+Sun Nov 29 20:18:50 CET 2026;Salida;ENVIADO;51;FRAGIL;4046
+Sun Nov 29 20:18:50 CET 2026;Clasificador-1;CLASIFICADO;63;GRANDE;compresion
+Sun Nov 29 20:18:50 CET 2026;Procesador-1;FIN_PROCESO;53;URGENTE;ruta_urgente
+Sun Nov 29 20:18:50 CET 2026;Procesador-1;INICIO_PROCESO;54;PEQUENO;validacion
+Sun Nov 29 20:18:51 CET 2026;Productor;GENERADO;65;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:51 CET 2026;Salida;ENVIADO;53;URGENTE;3689
+Sun Nov 29 20:18:51 CET 2026;Clasificador-2;CLASIFICADO;64;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:51 CET 2026;Productor;GENERADO;66;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:51 CET 2026;Procesador-1;FIN_PROCESO;54;PEQUENO;validacion
+Sun Nov 29 20:18:51 CET 2026;Procesador-1;INICIO_PROCESO;55;GRANDE;compresion
+Sun Nov 29 20:18:51 CET 2026;Salida;ENVIADO;54;PEQUENO;3790
+Sun Nov 29 20:18:51 CET 2026;Clasificador-1;CLASIFICADO;65;URGENTE;ruta_urgente
+Sun Nov 29 20:18:51 CET 2026;Procesador-2;FIN_PROCESO;52;FRAGIL;embalaje
+Sun Nov 29 20:18:51 CET 2026;Procesador-2;INICIO_PROCESO;56;GRANDE;compresion
+Sun Nov 29 20:18:51 CET 2026;Productor;GENERADO;67;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:51 CET 2026;Salida;ENVIADO;52;FRAGIL;4595
+Sun Nov 29 20:18:51 CET 2026;Clasificador-2;CLASIFICADO;66;URGENTE;ruta_urgente
+Sun Nov 29 20:18:51 CET 2026;Productor;GENERADO;68;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:52 CET 2026;Productor;GENERADO;69;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:52 CET 2026;Productor;GENERADO;70;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:52 CET 2026;Procesador-1;FIN_PROCESO;55;GRANDE;compresion
+Sun Nov 29 20:18:52 CET 2026;Procesador-1;INICIO_PROCESO;57;PEQUENO;validacion
+Sun Nov 29 20:18:52 CET 2026;Salida;ENVIADO;55;GRANDE;4791
+Sun Nov 29 20:18:52 CET 2026;Productor;GENERADO;71;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:52 CET 2026;Clasificador-1;CLASIFICADO;67;FRAGIL;embalaje
+Sun Nov 29 20:18:52 CET 2026;Procesador-2;FIN_PROCESO;56;GRANDE;compresion
+Sun Nov 29 20:18:52 CET 2026;Procesador-2;INICIO_PROCESO;58;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:53 CET 2026;Salida;ENVIADO;56;GRANDE;4693
+Sun Nov 29 20:18:53 CET 2026;Procesador-1;FIN_PROCESO;57;PEQUENO;validacion
+Sun Nov 29 20:18:53 CET 2026;Procesador-1;INICIO_PROCESO;59;PEQUENO;validacion
+Sun Nov 29 20:18:53 CET 2026;Clasificador-2;CLASIFICADO;68;PEQUENO;validacion
+Sun Nov 29 20:18:53 CET 2026;Productor;GENERADO;72;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:53 CET 2026;Salida;ENVIADO;57;PEQUENO;4592
+Sun Nov 29 20:18:53 CET 2026;Clasificador-1;CLASIFICADO;69;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:53 CET 2026;Productor;GENERADO;73;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:53 CET 2026;Procesador-1;FIN_PROCESO;59;PEQUENO;validacion
+Sun Nov 29 20:18:53 CET 2026;Procesador-1;INICIO_PROCESO;60;PEQUENO;validacion
+Sun Nov 29 20:18:53 CET 2026;Procesador-2;FIN_PROCESO;58;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:53 CET 2026;Procesador-2;INICIO_PROCESO;61;FRAGIL;embalaje
+Sun Nov 29 20:18:53 CET 2026;Salida;ENVIADO;59;PEQUENO;4390
+Sun Nov 29 20:18:53 CET 2026;Clasificador-2;CLASIFICADO;70;URGENTE;ruta_urgente
+Sun Nov 29 20:18:53 CET 2026;Productor;GENERADO;74;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:53 CET 2026;Salida;ENVIADO;58;MEDIANO;4840
+Sun Nov 29 20:18:53 CET 2026;Clasificador-1;CLASIFICADO;71;GRANDE;compresion
+Sun Nov 29 20:18:53 CET 2026;Procesador-1;FIN_PROCESO;60;PEQUENO;validacion
+Sun Nov 29 20:18:53 CET 2026;Procesador-1;INICIO_PROCESO;62;URGENTE;ruta_urgente
+Sun Nov 29 20:18:54 CET 2026;Salida;ENVIADO;60;PEQUENO;4489
+Sun Nov 29 20:18:54 CET 2026;Productor;GENERADO;75;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:54 CET 2026;Clasificador-2;CLASIFICADO;72;GRANDE;compresion
+Sun Nov 29 20:18:54 CET 2026;Procesador-1;FIN_PROCESO;62;URGENTE;ruta_urgente
+Sun Nov 29 20:18:54 CET 2026;Procesador-1;INICIO_PROCESO;63;GRANDE;compresion
+Sun Nov 29 20:18:54 CET 2026;Salida;ENVIADO;62;URGENTE;4139
+Sun Nov 29 20:18:54 CET 2026;Clasificador-1;CLASIFICADO;73;URGENTE;ruta_urgente
+Sun Nov 29 20:18:54 CET 2026;Productor;GENERADO;76;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:54 CET 2026;Procesador-2;FIN_PROCESO;61;FRAGIL;embalaje
+Sun Nov 29 20:18:54 CET 2026;Procesador-2;INICIO_PROCESO;64;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:54 CET 2026;Productor;GENERADO;77;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:54 CET 2026;Salida;ENVIADO;61;FRAGIL;4891
+Sun Nov 29 20:18:54 CET 2026;Clasificador-2;CLASIFICADO;74;URGENTE;ruta_urgente
+Sun Nov 29 20:18:54 CET 2026;Productor;GENERADO;78;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:55 CET 2026;Productor;GENERADO;79;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:55 CET 2026;Procesador-2;FIN_PROCESO;64;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:55 CET 2026;Procesador-2;INICIO_PROCESO;65;URGENTE;ruta_urgente
+Sun Nov 29 20:18:55 CET 2026;Procesador-1;FIN_PROCESO;63;GRANDE;compresion
+Sun Nov 29 20:18:55 CET 2026;Procesador-1;INICIO_PROCESO;66;URGENTE;ruta_urgente
+Sun Nov 29 20:18:55 CET 2026;Salida;ENVIADO;64;MEDIANO;4688
+Sun Nov 29 20:18:55 CET 2026;Clasificador-1;CLASIFICADO;75;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:55 CET 2026;Procesador-2;FIN_PROCESO;65;URGENTE;ruta_urgente
+Sun Nov 29 20:18:55 CET 2026;Procesador-2;INICIO_PROCESO;67;FRAGIL;embalaje
+Sun Nov 29 20:18:55 CET 2026;Productor;GENERADO;80;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:55 CET 2026;Salida;ENVIADO;63;GRANDE;5140
+Sun Nov 29 20:18:55 CET 2026;Clasificador-2;CLASIFICADO;76;URGENTE;ruta_urgente
+Sun Nov 29 20:18:55 CET 2026;Procesador-1;FIN_PROCESO;66;URGENTE;ruta_urgente
+Sun Nov 29 20:18:55 CET 2026;Procesador-1;INICIO_PROCESO;68;PEQUENO;validacion
+Sun Nov 29 20:18:55 CET 2026;Salida;ENVIADO;65;URGENTE;4690
+Sun Nov 29 20:18:55 CET 2026;Clasificador-1;CLASIFICADO;77;URGENTE;ruta_urgente
+Sun Nov 29 20:18:55 CET 2026;Productor;GENERADO;81;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:55 CET 2026;Clasificador-2;CLASIFICADO;78;GRANDE;compresion
+Sun Nov 29 20:18:55 CET 2026;Salida;ENVIADO;66;URGENTE;4539
+Sun Nov 29 20:18:56 CET 2026;Procesador-1;FIN_PROCESO;68;PEQUENO;validacion
+Sun Nov 29 20:18:56 CET 2026;Procesador-1;INICIO_PROCESO;69;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:56 CET 2026;Productor;GENERADO;82;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:56 CET 2026;Salida;ENVIADO;68;PEQUENO;4288
+Sun Nov 29 20:18:56 CET 2026;Clasificador-1;CLASIFICADO;79;URGENTE;ruta_urgente
+Sun Nov 29 20:18:56 CET 2026;Productor;GENERADO;83;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:56 CET 2026;Procesador-2;FIN_PROCESO;67;FRAGIL;embalaje
+Sun Nov 29 20:18:56 CET 2026;Procesador-2;INICIO_PROCESO;70;URGENTE;ruta_urgente
+Sun Nov 29 20:18:56 CET 2026;Salida;ENVIADO;67;FRAGIL;5038
+Sun Nov 29 20:18:56 CET 2026;Clasificador-2;CLASIFICADO;80;GRANDE;compresion
+Sun Nov 29 20:18:56 CET 2026;Productor;GENERADO;84;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:56 CET 2026;Procesador-2;FIN_PROCESO;70;URGENTE;ruta_urgente
+Sun Nov 29 20:18:56 CET 2026;Procesador-2;INICIO_PROCESO;71;GRANDE;compresion
+Sun Nov 29 20:18:56 CET 2026;Procesador-1;FIN_PROCESO;69;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:56 CET 2026;Procesador-1;INICIO_PROCESO;72;GRANDE;compresion
+Sun Nov 29 20:18:56 CET 2026;Salida;ENVIADO;70;URGENTE;4387
+Sun Nov 29 20:18:56 CET 2026;Clasificador-1;CLASIFICADO;81;PEQUENO;validacion
+Sun Nov 29 20:18:56 CET 2026;Clasificador-2;CLASIFICADO;82;FRAGIL;embalaje
+Sun Nov 29 20:18:57 CET 2026;Productor;GENERADO;85;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:57 CET 2026;Salida;ENVIADO;69;MEDIANO;4839
+Sun Nov 29 20:18:57 CET 2026;Productor;GENERADO;86;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:18:57 CET 2026;Productor;GENERADO;87;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:57 CET 2026;Productor;GENERADO;88;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:18:58 CET 2026;Procesador-2;FIN_PROCESO;71;GRANDE;compresion
+Sun Nov 29 20:18:58 CET 2026;Procesador-2;INICIO_PROCESO;73;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Procesador-1;FIN_PROCESO;72;GRANDE;compresion
+Sun Nov 29 20:18:58 CET 2026;Procesador-1;INICIO_PROCESO;74;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Salida;ENVIADO;71;GRANDE;5390
+Sun Nov 29 20:18:58 CET 2026;Productor;GENERADO;89;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:58 CET 2026;Clasificador-1;CLASIFICADO;83;FRAGIL;embalaje
+Sun Nov 29 20:18:58 CET 2026;Clasificador-2;CLASIFICADO;84;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:58 CET 2026;Procesador-2;FIN_PROCESO;73;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Procesador-2;INICIO_PROCESO;75;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:58 CET 2026;Procesador-1;FIN_PROCESO;74;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Procesador-1;INICIO_PROCESO;76;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Salida;ENVIADO;72;GRANDE;5241
+Sun Nov 29 20:18:58 CET 2026;Clasificador-1;CLASIFICADO;85;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:58 CET 2026;Clasificador-2;CLASIFICADO;86;GRANDE;compresion
+Sun Nov 29 20:18:58 CET 2026;Salida;ENVIADO;73;URGENTE;5090
+Sun Nov 29 20:18:58 CET 2026;Productor;GENERADO;90;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:58 CET 2026;Procesador-1;FIN_PROCESO;76;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Procesador-1;INICIO_PROCESO;77;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Salida;ENVIADO;74;URGENTE;4940
+Sun Nov 29 20:18:58 CET 2026;Clasificador-1;CLASIFICADO;87;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Procesador-1;FIN_PROCESO;77;URGENTE;ruta_urgente
+Sun Nov 29 20:18:58 CET 2026;Procesador-1;INICIO_PROCESO;78;GRANDE;compresion
+Sun Nov 29 20:18:58 CET 2026;Salida;ENVIADO;76;URGENTE;4490
+Sun Nov 29 20:18:58 CET 2026;Productor;GENERADO;91;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:18:58 CET 2026;Salida;ENVIADO;77;URGENTE;4340
+Sun Nov 29 20:18:59 CET 2026;Procesador-2;FIN_PROCESO;75;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:59 CET 2026;Procesador-2;INICIO_PROCESO;79;URGENTE;ruta_urgente
+Sun Nov 29 20:18:59 CET 2026;Clasificador-2;CLASIFICADO;88;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:18:59 CET 2026;Productor;GENERADO;92;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:18:59 CET 2026;Salida;ENVIADO;75;MEDIANO;5137
+Sun Nov 29 20:18:59 CET 2026;Clasificador-1;CLASIFICADO;89;PEQUENO;validacion
+Sun Nov 29 20:18:59 CET 2026;Procesador-2;FIN_PROCESO;79;URGENTE;ruta_urgente
+Sun Nov 29 20:18:59 CET 2026;Procesador-2;INICIO_PROCESO;80;GRANDE;compresion
+Sun Nov 29 20:18:59 CET 2026;Salida;ENVIADO;79;URGENTE;4184
+Sun Nov 29 20:18:59 CET 2026;Productor;GENERADO;93;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:18:59 CET 2026;Clasificador-2;CLASIFICADO;90;FRAGIL;embalaje
+Sun Nov 29 20:18:59 CET 2026;Productor;GENERADO;94;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:19:00 CET 2026;Productor;GENERADO;95;URGENTE;paquete en la cola de entrada
+Sun Nov 29 20:19:00 CET 2026;Procesador-1;FIN_PROCESO;78;GRANDE;compresion
+Sun Nov 29 20:19:00 CET 2026;Procesador-1;INICIO_PROCESO;81;PEQUENO;validacion
+Sun Nov 29 20:19:00 CET 2026;Salida;ENVIADO;78;GRANDE;5337
+Sun Nov 29 20:19:00 CET 2026;Clasificador-1;CLASIFICADO;91;FRAGIL;embalaje
+Sun Nov 29 20:19:00 CET 2026;Productor;GENERADO;96;PEQUENO;paquete en la cola de entrada
+Sun Nov 29 20:19:00 CET 2026;Procesador-1;FIN_PROCESO;81;PEQUENO;validacion
+Sun Nov 29 20:19:00 CET 2026;Procesador-1;INICIO_PROCESO;82;FRAGIL;embalaje
+Sun Nov 29 20:19:00 CET 2026;Procesador-2;FIN_PROCESO;80;GRANDE;compresion
+Sun Nov 29 20:19:00 CET 2026;Procesador-2;INICIO_PROCESO;83;FRAGIL;embalaje
+Sun Nov 29 20:19:00 CET 2026;Productor;GENERADO;97;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:19:00 CET 2026;Salida;ENVIADO;81;PEQUENO;4835
+Sun Nov 29 20:19:00 CET 2026;Clasificador-2;CLASIFICADO;92;URGENTE;ruta_urgente
+Sun Nov 29 20:19:00 CET 2026;Clasificador-1;CLASIFICADO;93;PEQUENO;validacion
+Sun Nov 29 20:19:00 CET 2026;Salida;ENVIADO;80;GRANDE;5287
+Sun Nov 29 20:19:00 CET 2026;Productor;GENERADO;98;MEDIANO;paquete en la cola de entrada
+Sun Nov 29 20:19:01 CET 2026;Productor;GENERADO;99;GRANDE;paquete en la cola de entrada
+Sun Nov 29 20:19:01 CET 2026;Procesador-1;FIN_PROCESO;82;FRAGIL;embalaje
+Sun Nov 29 20:19:01 CET 2026;Procesador-1;INICIO_PROCESO;84;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:01 CET 2026;Productor;GENERADO;100;FRAGIL;paquete en la cola de entrada
+Sun Nov 29 20:19:01 CET 2026;Procesador-2;FIN_PROCESO;83;FRAGIL;embalaje
+Sun Nov 29 20:19:01 CET 2026;Procesador-2;INICIO_PROCESO;85;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:01 CET 2026;Salida;ENVIADO;82;FRAGIL;5534
+Sun Nov 29 20:19:01 CET 2026;Clasificador-2;CLASIFICADO;94;GRANDE;compresion
+Sun Nov 29 20:19:01 CET 2026;Clasificador-1;CLASIFICADO;95;URGENTE;ruta_urgente
+Sun Nov 29 20:19:01 CET 2026;Salida;ENVIADO;83;FRAGIL;5385
+Sun Nov 29 20:19:02 CET 2026;Procesador-1;FIN_PROCESO;84;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:02 CET 2026;Procesador-1;INICIO_PROCESO;86;GRANDE;compresion
+Sun Nov 29 20:19:02 CET 2026;Procesador-2;FIN_PROCESO;85;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:02 CET 2026;Procesador-2;INICIO_PROCESO;87;URGENTE;ruta_urgente
+Sun Nov 29 20:19:02 CET 2026;Salida;ENVIADO;84;MEDIANO;5634
+Sun Nov 29 20:19:02 CET 2026;Clasificador-2;CLASIFICADO;96;PEQUENO;validacion
+Sun Nov 29 20:19:02 CET 2026;Clasificador-1;CLASIFICADO;97;GRANDE;compresion
+Sun Nov 29 20:19:02 CET 2026;Procesador-2;FIN_PROCESO;87;URGENTE;ruta_urgente
+Sun Nov 29 20:19:02 CET 2026;Procesador-2;INICIO_PROCESO;88;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:02 CET 2026;Salida;ENVIADO;85;MEDIANO;5484
+Sun Nov 29 20:19:02 CET 2026;Salida;ENVIADO;87;URGENTE;5034
+Sun Nov 29 20:19:02 CET 2026;Clasificador-2;CLASIFICADO;98;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:03 CET 2026;Procesador-2;FIN_PROCESO;88;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:03 CET 2026;Procesador-2;INICIO_PROCESO;89;PEQUENO;validacion
+Sun Nov 29 20:19:03 CET 2026;Salida;ENVIADO;88;MEDIANO;5431
+Sun Nov 29 20:19:03 CET 2026;Clasificador-1;CLASIFICADO;99;GRANDE;compresion
+Sun Nov 29 20:19:03 CET 2026;Procesador-1;FIN_PROCESO;86;GRANDE;compresion
+Sun Nov 29 20:19:03 CET 2026;Procesador-1;INICIO_PROCESO;90;FRAGIL;embalaje
+Sun Nov 29 20:19:03 CET 2026;Procesador-2;FIN_PROCESO;89;PEQUENO;validacion
+Sun Nov 29 20:19:03 CET 2026;Procesador-2;INICIO_PROCESO;91;FRAGIL;embalaje
+Sun Nov 29 20:19:03 CET 2026;Salida;ENVIADO;86;GRANDE;6334
+Sun Nov 29 20:19:03 CET 2026;Clasificador-2;CLASIFICADO;100;FRAGIL;embalaje
+Sun Nov 29 20:19:03 CET 2026;Salida;ENVIADO;89;PEQUENO;5582
+Sun Nov 29 20:19:04 CET 2026;Procesador-1;FIN_PROCESO;90;FRAGIL;embalaje
+Sun Nov 29 20:19:04 CET 2026;Procesador-1;INICIO_PROCESO;92;URGENTE;ruta_urgente
+Sun Nov 29 20:19:04 CET 2026;Procesador-2;FIN_PROCESO;91;FRAGIL;embalaje
+Sun Nov 29 20:19:04 CET 2026;Procesador-2;INICIO_PROCESO;93;PEQUENO;validacion
+Sun Nov 29 20:19:04 CET 2026;Salida;ENVIADO;90;FRAGIL;6131
+Sun Nov 29 20:19:04 CET 2026;Procesador-1;FIN_PROCESO;92;URGENTE;ruta_urgente
+Sun Nov 29 20:19:04 CET 2026;Procesador-1;INICIO_PROCESO;94;GRANDE;compresion
+Sun Nov 29 20:19:04 CET 2026;Salida;ENVIADO;91;FRAGIL;5982
+Sun Nov 29 20:19:04 CET 2026;Salida;ENVIADO;92;URGENTE;5831
+Sun Nov 29 20:19:05 CET 2026;Procesador-2;FIN_PROCESO;93;PEQUENO;validacion
+Sun Nov 29 20:19:05 CET 2026;Procesador-2;INICIO_PROCESO;95;URGENTE;ruta_urgente
+Sun Nov 29 20:19:05 CET 2026;Salida;ENVIADO;93;PEQUENO;5730
+Sun Nov 29 20:19:05 CET 2026;Procesador-2;FIN_PROCESO;95;URGENTE;ruta_urgente
+Sun Nov 29 20:19:05 CET 2026;Procesador-2;INICIO_PROCESO;96;PEQUENO;validacion
+Sun Nov 29 20:19:05 CET 2026;Salida;ENVIADO;95;URGENTE;5380
+Sun Nov 29 20:19:05 CET 2026;Procesador-2;FIN_PROCESO;96;PEQUENO;validacion
+Sun Nov 29 20:19:05 CET 2026;Procesador-2;INICIO_PROCESO;97;GRANDE;compresion
+Sun Nov 29 20:19:05 CET 2026;Salida;ENVIADO;96;PEQUENO;5480
+Sun Nov 29 20:19:06 CET 2026;Procesador-1;FIN_PROCESO;94;GRANDE;compresion
+Sun Nov 29 20:19:06 CET 2026;Procesador-1;INICIO_PROCESO;98;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:06 CET 2026;Salida;ENVIADO;94;GRANDE;6479
+Sun Nov 29 20:19:06 CET 2026;Procesador-1;FIN_PROCESO;98;MEDIANO;comprobar_etiqueta
+Sun Nov 29 20:19:06 CET 2026;Procesador-1;INICIO_PROCESO;99;GRANDE;compresion
+Sun Nov 29 20:19:06 CET 2026;Salida;ENVIADO;98;MEDIANO;5979
+Sun Nov 29 20:19:06 CET 2026;Procesador-2;FIN_PROCESO;97;GRANDE;compresion
+Sun Nov 29 20:19:07 CET 2026;Salida;ENVIADO;97;GRANDE;6480
+Sun Nov 29 20:19:08 CET 2026;Procesador-1;FIN_PROCESO;99;GRANDE;compresion
+Sun Nov 29 20:19:08 CET 2026;Procesador-1;INICIO_PROCESO;100;FRAGIL;embalaje
+Sun Nov 29 20:19:08 CET 2026;Salida;ENVIADO;99;GRANDE;6979
+Sun Nov 29 20:19:09 CET 2026;Procesador-1;FIN_PROCESO;100;FRAGIL;embalaje
+Sun Nov 29 20:19:09 CET 2026;Salida;ENVIADO;100;FRAGIL;7679
+Sun Nov 29 20:19:09 CET 2026;Salida;FIN_SIMULACION;0;-;fin

@@ -1,0 +1,17 @@
+SIMULADOR ZARALOGIS
+
+Hace falta tener el JDK de Java instalado.
+
+Para ejecutarlo :
+  javac *.java
+  java Simulador
+
+Tambien se puede ejecutar desde VS Code con el boton Run de Simulador.java.
+Hay que ejecutar SIEMPRE Simulador. 
+La simulacion termina cuando se han enviado todos los paquetes (100 ). Al terminar se han creado:
+  log.txt             lo que hacen los hilos, con fecha y hora
+  estadisticas.txt    las estadisticas que se van sacando cada 5 segundos
+
+Para probar otras configuraciones se cambian los numeros que hay al
+principio del main de Simulador.java (total de paquetes, intervalo, hilos, tamanos de cola).
+El total de paquetes tiene que dividirse entre clasificadores y procesadores.

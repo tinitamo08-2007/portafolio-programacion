@@ -1,0 +1,80 @@
+--- Estadisticas (segundo 5) ---
+Generados: 16
+Clasificados: 15
+Procesados: 11
+Enviados: 11
+Esperando para clasificar: 1
+Esperando para procesar: 4
+Dentro del centro: 5
+Tiempo medio en el centro: 1239 ms
+
+--- Estadisticas (segundo 10) ---
+Generados: 32
+Clasificados: 32
+Procesados: 27
+Enviados: 26
+Esperando para clasificar: 0
+Esperando para procesar: 5
+Dentro del centro: 6
+Tiempo medio en el centro: 1210 ms
+
+--- Estadisticas (segundo 15) ---
+Generados: 49
+Clasificados: 48
+Procesados: 38
+Enviados: 38
+Esperando para clasificar: 1
+Esperando para procesar: 10
+Dentro del centro: 11
+Tiempo medio en el centro: 1599 ms
+
+--- Estadisticas (segundo 20) ---
+Generados: 66
+Clasificados: 64
+Procesados: 52
+Enviados: 52
+Esperando para clasificar: 2
+Esperando para procesar: 12
+Dentro del centro: 14
+Tiempo medio en el centro: 2183 ms
+
+--- Estadisticas (segundo 25) ---
+Generados: 82
+Clasificados: 79
+Procesados: 67
+Enviados: 67
+Esperando para clasificar: 3
+Esperando para procesar: 12
+Dentro del centro: 15
+Tiempo medio en el centro: 2718 ms
+
+--- Estadisticas (segundo 30) ---
+Generados: 99
+Clasificados: 93
+Procesados: 81
+Enviados: 81
+Esperando para clasificar: 6
+Esperando para procesar: 12
+Dentro del centro: 18
+Tiempo medio en el centro: 3094 ms
+
+--- Estadisticas (segundo 35) ---
+Generados: 100
+Clasificados: 100
+Procesados: 96
+Enviados: 96
+Esperando para clasificar: 0
+Esperando para procesar: 4
+Dentro del centro: 4
+Tiempo medio en el centro: 3500 ms
+
+--- Estadisticas (segundo 38) ---
+Generados: 100
+Clasificados: 100
+Procesados: 100
+Enviados: 100
+Esperando para clasificar: 0
+Esperando para procesar: 0
+Dentro del centro: 0
+Tiempo medio en el centro: 3632 ms
+

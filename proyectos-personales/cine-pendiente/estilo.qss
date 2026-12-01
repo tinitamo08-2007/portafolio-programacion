@@ -1,0 +1,166 @@
+/* Hoja de estilos de "Cine pendiente" */
+
+/* Fondo y texto general */
+QMainWindow, QWidget {
+    background-color: #fff0f6;
+    color: #6d3a50;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* Barra de menú y barra de estado */
+QMenuBar {
+    background-color: #fff0f6;
+    color: #6d3a50;
+}
+QMenuBar::item:selected {
+    background-color: #f8bbd0;
+    color: #ad1457;
+}
+QMenu {
+    background-color: #ffffff;
+    color: #6d3a50;
+    border: 1px solid #f8bbd0;
+}
+QMenu::item:selected {
+    background-color: #f8bbd0;
+    color: #ad1457;
+}
+QStatusBar {
+    color: #b0708a;
+}
+
+/* Paneles */
+QGroupBox {
+    background-color: #ffe3ee;
+    border: 2px solid #f8bbd0;
+    border-radius: 12px;
+    margin-top: 14px;
+    padding: 10px;
+    font-weight: bold;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 14px;
+    padding: 0 8px;
+    background-color: #fff0f6;
+    color: #ec407a;
+}
+QGroupBox QLabel, QGroupBox QCheckBox {
+    background-color: transparent;
+    font-weight: normal;
+}
+
+/* Campos de texto, fecha y desplegables */
+QLineEdit, QTextEdit, QDateEdit, QComboBox {
+    background-color: #ffffff;
+    color: #6d3a50;
+    border: 1px solid #f48fb1;
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+QLineEdit:focus, QTextEdit:focus, QDateEdit:focus, QComboBox:focus {
+    border: 2px solid #ec407a;
+}
+QComboBox QAbstractItemView {
+    background-color: #ffffff;
+    color: #6d3a50;
+    selection-background-color: #ff80ab;
+    selection-color: #ffffff;
+}
+
+/* Lista de películas */
+QListWidget {
+    background-color: #ffffff;
+    color: #6d3a50;
+    border: 1px solid #f48fb1;
+    border-radius: 8px;
+    padding: 4px;
+}
+QListWidget::item {
+    padding: 6px;
+    border-bottom: 1px dashed #f8bbd0;
+}
+QListWidget::item:hover {
+    background-color: #ffe3ee;
+}
+QListWidget::item:selected {
+    background-color: #ff80ab;
+    color: #ffffff;
+}
+
+/* Botones */
+QPushButton {
+    background-color: #f8bbd0;
+    color: #ad1457;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 14px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #f48fb1;
+    color: #ffffff;
+}
+/* El botón de guardar es el principal, en rosa fuerte */
+QPushButton#boton_guardar {
+    background-color: #ec407a;
+    color: #ffffff;
+}
+QPushButton#boton_guardar:hover {
+    background-color: #d81b60;
+}
+/* El botón de eliminar se pone lila al pasar el ratón */
+QPushButton#boton_eliminar:hover {
+    background-color: #b39ddb;
+    color: #ffffff;
+}
+
+/* Casillas */
+QCheckBox::indicator {
+    width: 14px;
+    height: 14px;
+    border: 2px solid #f48fb1;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+QCheckBox::indicator:checked {
+    background-color: #ec407a;
+    border: 2px solid #ec407a;
+}
+
+/* Slider */
+QSlider::groove:horizontal {
+    height: 6px;
+    background-color: #f8bbd0;
+    border-radius: 3px;
+}
+QSlider::sub-page:horizontal {
+    background-color: #ff80ab;
+    border-radius: 3px;
+}
+QSlider::handle:horizontal {
+    background-color: #ec407a;
+    width: 16px;
+    margin: -5px 0;
+    border-radius: 8px;
+}
+
+/* Etiquetas con color propio */
+QLabel#label_ganas {
+    color: #ec407a;
+    font-weight: bold;
+}
+QLabel#label_contador {
+    color: #9575cd;
+}
+
+/* Calendario del QDateEdit */
+QCalendarWidget QWidget {
+    background-color: #ffffff;
+    color: #6d3a50;
+}
+QCalendarWidget QAbstractItemView {
+    selection-background-color: #ff80ab;
+    selection-color: #ffffff;
+}

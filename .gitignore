@@ -1,0 +1,8 @@
+__pycache__/
+*.class
+.idea/
+build/
+.gradle/
+local.properties
+*.iml
+.dart_tool/
